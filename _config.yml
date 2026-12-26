@@ -1,0 +1,12 @@
+title: "认知边疆"
+description: "每天一个新原理，逐步扩展理解世界的方式。"
+lang: zh-CN
+url: "https://tyrchen.github.io"
+baseurl: "/cognitive-frontier"
+permalink: /articles/:year/:month/:day/:title/
+timezone: America/Los_Angeles
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+exclude: [README.md, PUBLISHING.md]
